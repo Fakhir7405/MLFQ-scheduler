@@ -56,5 +56,5 @@ P3 4 8 0
 ## 🛠️ How to Compile & Run
 
 ```bash
-gcc 24L-0512_Q1.c -o mlfq
-./mlfq
+gcc MLFQ_Scheduler.c -o MLFQ_Scheduler
+./MLFQ_Scheduler
